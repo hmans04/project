@@ -1,0 +1,211 @@
+/* --- Загальні стилі --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #CCCCFF;
+    padding-bottom: 60px; /* Щоб футер не перекривав контент */
+}
+
+/* --- Header (Шапка) --- */
+.head {
+    display: flex;
+    justify-content: space-between; /* Вирівнювання по ширині */
+    align-items: center; /* Центрування по вертикалі */
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    /* Додамо трохи відступів з боків, щоб не прилипало до краю екрану */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+
+.menu-links {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Забираємо маркери */
+}
+
+.menu-item {
+    display: inline; /* В рядок */
+    margin: 0 15px; /* Відступи зліва та справа */
+}
+
+.menu-item-link {
+    color: white;
+    text-decoration: none; /* Прибираємо підкреслення */
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.menu-item-link:hover {
+    color: #ff6f61; /* Зміна кольору при наведенні */
+}
+
+/* --- Hero Section (Головна) --- */
+.hero {
+    height: 100vh;
+    background: url("img/hero.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-info {
+    background-color: rgba(0,0,0,0.5);
+    padding: 40px;
+    width: 720px;
+    border-radius: 10px;
+}
+
+.hero-title {
+    font-size: 64px;
+    margin: 0;
+}
+
+.hero-text {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+/* -------- INTRO -------- */
+
+.intro, .destinations, .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.intro-title,
+.destinations-title,
+.contact-title {
+    font-size: 40px;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* КАРТКИ intro */
+.card {
+    display: flex;
+    background: white;
+    width: 900px;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.card-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.card-list {
+    list-style: none;
+    padding: 0;
+}
+
+.card-list-item {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.card-title {
+    margin-top: 0;
+    color: #0073e6;
+}
+
+/* --- Destinations (Напрямки) --- */
+.destinations-container {
+    display: flex;
+    flex-wrap: wrap; /* Перенесення на новий рядок */
+    justify-content: space-between; /* Пропуски між елементами */
+    width: 100%;
+    max-width: 1200px;
+}
+
+.destination {
+    background-color: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%; /* Приблизно третина ширини */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.destination:hover {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.destination-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.destination-title {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+/* --- Contact Form (Контакти) --- */
+.form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    box-sizing: border-box; /* Щоб padding не збільшував ширину */
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6f61;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+    background-color: #e55a50;
+}
+
+/* --- Footer (Підвал) --- */
+.footer {
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
